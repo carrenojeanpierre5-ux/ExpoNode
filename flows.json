@@ -1,1 +1,55 @@
-[]
+[
+    {
+        "id": "9c225057bf3dab21",
+        "type": "tab",
+        "label": "Flujo 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "858be4cb479bca22",
+        "type": "inject",
+        "z": "9c225057bf3dab21",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 470,
+        "y": 200,
+        "wires": [
+            [
+                "31d3f939d5927c7d"
+            ]
+        ]
+    },
+    {
+        "id": "31d3f939d5927c7d",
+        "type": "debug",
+        "z": "9c225057bf3dab21",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 660,
+        "y": 200,
+        "wires": []
+    }
+]
